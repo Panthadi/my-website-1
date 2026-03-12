@@ -1,0 +1,42 @@
+!DOCTYPE html
+html
+head
+titleMy Digital Marketing Websitetitle
+link rel=stylesheet href=style.css
+head
+
+body
+
+header
+h1My Digital Marketing Agencyh1
+pGrow Your Business Onlinep
+header
+
+nav
+a href=#Homea
+a href=#Abouta
+a href=#Servicesa
+a href=#Contacta
+nav
+
+section
+h2About Ush2
+pWe help businesses grow using SEO, Social Media Marketing, and Google Ads.p
+section
+
+section
+h2Our Servicesh2
+ul
+liWebsite Designli
+liSEO Optimizationli
+liSocial Media Marketingli
+liEmail Marketingli
+ul
+section
+
+button onclick=showMessage()Contact Usbutton
+
+script src=script.jsscript
+
+body
+html
